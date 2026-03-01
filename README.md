@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi 👋, I'm Ayushman Singh
 
-<!--
-**Ayushman-Tech-Art/Ayushman-Tech-Art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at Chandigarh University  
+💻 Aspiring Software Engineer  
+🚀 Passionate about Automation, Cloud & Backend Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🔭 Currently building small real-world projects to strengthen fundamentals
+- 🌱 Learning Data Structures, OOP & Cloud Concepts
+- 🧠 Interested in scalable systems and automation
+- 🎯 Goal: To become a strong Software Engineer
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- C
+- C++
+- Python
+- Java (Basic)
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Linux Basics
+
+---
+
+## 📂 Projects
+
+🔹 [Student Management System (C++)](https://github.com/Ayushman-Tech-Art/student-management-system-cpp)  
+🔹 [Python File Organizer](https://github.com/Ayushman-Tech-Art/python-file-organizer)  
+🔹 [Personal Portfolio Website](https://github.com/Ayushman-Tech-Art/personal-portfolio-web)
+
+---
+
+## 📫 Contact Me
+
+📧 Email: vihhub@gmail.com  
+📍 Location: Gurugram, Haryana, India  
+
+---
+
+⭐ Always open to learning and collaborating on new opportunities.## Hi there 👋
+
+
